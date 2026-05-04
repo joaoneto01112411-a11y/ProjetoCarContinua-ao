@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: #ffffff;
+}
+
+h1, h2, h3, h4, h5, h6{
+    color: black;
+}
+
+p, label{
+    color: rgb(0, 0, 0);
+}
+
+input{
+    border: none;
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+}
+
+input[type= "text"], input[type= "number"], input[type= "date"], input[type= "file"], textarea{
+    width: 400px;
+}
+
+textarea{
+    padding: 10px 5px;
+}
+
+.cabecalho{
+    height: 160px;
+    padding: 20px;
+    background-color: #01f8ae;
+}
+
+.cabecalho h3{
+    color: rgb(0, 0, 0);
+    margin-top: 0;
+}
+
+.form-container{
+    background-color: rgb(7, 214, 214);
+    width: 60%;
+    margin: 0 auto;
+    position: relative;
+    top: -46px;
+}
+
+.form-header{
+        border-bottom: 1px solid #dfdfdf;
+        height: 45px;
+}
+
+.form-header p{
+    color: #ffffff;
+    border-bottom:  2px solid  #01f8ae;
+    width: 100%;
+    text-align: center;
+    margin:  0 auto;
+    text-transform: uppercase;
+    height: 45px;
+    list-style: 45px;
+}
+
+.form-body{
+    padding: 30px;
+}
+
+.titulo-form{
+   margin-bottom: 15px;
+}
+.form-body p{
+    margin-bottom: 20px;
+}
+
+.campo-obrigatorio{
+    color: red;
+}
+
+.caixaInpust{
+    margin-bottom: 35px;
+}
+
+.block{
+    display: block;
+}
+
+.caixaOpcional{
+    display: inline-block;
+    margin: 0 30px 0 30px;
+}
+
+.caixaOpcional li{
+    list-style: none;
+    margin-bottom: 5px;
+}

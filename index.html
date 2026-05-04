@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Store</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <h3>Cadastre seu Veiculo para vender mais rapido</h3>
+    </header>
+    <div class="form-container">
+        <div class="form-header">
+            <p>Fomulário</p>
+        </div>
+        <div class="form-body">
+            <h1 class="titulo-form">Venda facil seu carro</h1>
+            <p>Descreva as caracteristicas do seu carro e marque os opcionais que ele possui</p>
+            <form onsubmit="salvarCarros(event)">
+                <div class="caixaInpust">
+                    <label for="title">Titulo do Anuncio<span class="campo-obrigatorio">*</span></label>
+                    <input type="text" name="title" id="title" placeholder="Um titulo para anunciar seu carro" class="block">
+                </div class="caixaInpust">
+                 <div>
+                    <label for="preço">Preço <span class="campo-obrigatorio">*</span></label>
+                    <input type="text" name="number" id="number" placeholder="Defina o preço" class="block">
+                </div class="caixaInpust">
+                <div>
+                    <label for="Descricao">Descricao <span class="campo-obrigatorio">*</span></label>
+                    <textarea name="Descricao" id="Descricao" placeholder="Faça a descriçao do seu veiculo" class="block"></textarea>
+                </div>
+                <div class="caixaInpust">
+                    <label for="Marca">Marca<span class="campo-obrigatorio">*</span></label>
+                    <input type="text" name="Marca" id="Marca" placeholder="Defina a marca do sue veiculo" class="block">
+                </div>
+                <div class="caixaInpust">
+                    <label for="Modelo">Modelo<span class="campo-obrigatorio">*</span></label>
+                    <input type="text" name="Modelo" id="Modelo" placeholder="Defina o modelo do seu veiculo" class="block">
+                </div>
+                 <div class="caixaInpust">
+                    <label for="Kilometragem">Kilometragem<span class="campo-obrigatorio">*</span></label>
+                   <input type="number" name="Kilometragem" id="Kilometragem" placeholder="Kilometragem do seu veiculo" class="block">
+                </div>
+                 <div class="caixaInpust">
+                    <label for="DataDeCompra">Data de compra<span class="campo-obrigatorio">*</span></label>
+                   <input type="date" name="DataDeCompra" id="DataDeCompra" class="block">
+                </div>
+                <div class="caixaInpust">
+                    <p>Tipo De Câmbio: <span class="campo-obrigatorio">*</span></p>
+                    <input type="radio" name="marcha" id="manual">
+                    <label for="Manual">Manual</label>
+                    <input type="radio" name="marcha" id="auto">
+                    <label for="auto">Automatico</label>
+                </div>
+                <div class="caixaOpcional">
+                    <p>Opcionais</p>
+                    <ul class="listaOpcionais">
+                        <li><input type="checkbox" name="opcional[]" id="Airbag" value="Airbag">
+                        <label for="Airbag">Airbag</label></li>
+                        <li><input type="checkbox" name="opcional[]" id="Alarme" value="Alarme">
+                        <label for="Alarme">Alarme</label></li>
+                        <li><input type="checkbox" name="opcional[]" id="ArCondicionado" value="ArCondicionado">
+                        <label for="ArCondicionado">Ar Condicionado</label></li>
+                        <li><input type="checkbox" name="opcional[]" id="CameraDeRé" value="CameraDeRé">
+                        <label for="CameraDeRé">CameraDeRé</label></li>
+                    </ul>
+                </div>
+                 <div class="caixaOpcional">
+                    <ul class="listaOpcionais">
+                        <li><input type="checkbox" name="opcional[]" id="AssitenteDePista" value="AssitenteDePista">
+                        <label for="AssitenteDePista">Assitente De Pista</label></li>
+                        <li><input type="checkbox" name="opcional[]" id="PartidasemChave" value="PartidasemChave">
+                        <label for="PartidasemChave">Partida sem Chave</label></li>
+                        <li><input type="checkbox" name="opcional[]" id="IntegraçaocomSmartphone" value="IntegraçaocomSmartphone">
+                        <label for="IntegraçaocomSmartphone">Integraçao com smartphone</label></li>
+                        <li><input type="checkbox" name="opcional[]" id="BancodeCouro" value="BancodeCouro">
+                        <label for="BancodeCouro">Banco de Couro</label></li>
+                    </ul>
+                </div>
+                <div>
+                    <p>Fotos do carro <span>*</span></p>
+                    <input type="file" name="imagem" id="imagem" multiple accept="images/png, image/jpg">
+                </div>
+                <input type="submit" value="Enviar">
+            </form>
+            <hr>
+            <h2>Carro Cadastrados</h2>
+            <div></div>
+        </div>
+    </div>
+    <script src="script/script.js"></script>
+</body>
+</html>
